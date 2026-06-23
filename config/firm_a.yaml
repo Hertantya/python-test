@@ -1,0 +1,11 @@
+
+firm_name: "Firm A"
+firm_id: "firm_a"
+non_ig:
+  include_fallen_angels_by_rating: false
+gre_concentration:
+  grouping: "issuer"
+output:
+  utilization_format: "percent_1dp"
+  value_decimal_places: 1
+rounding_mode: "half_up"

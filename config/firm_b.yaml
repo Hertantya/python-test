@@ -1,0 +1,12 @@
+firm_name: "Firm B"
+firm_id: "firm_b"
+non_ig:
+  include_fallen_angels_by_rating: true
+gre_concentration:
+  grouping: "parent"
+
+output:
+  utilization_format: "truncated_bps"
+  value_decimal_places: 1
+
+rounding_mode: "half_up"

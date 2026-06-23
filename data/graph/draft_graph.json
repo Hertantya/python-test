@@ -1,0 +1,1453 @@
+{
+  "edges": [
+    {
+      "attrs": {},
+      "edge_type": "CONTRIBUTES_TO",
+      "provenance": {
+        "chunk_id": "chunk_sec3_3_liquidity",
+        "extraction_confidence": 0.95,
+        "extraction_method": "rule_based",
+        "ingested_at": "2026-06-23T04:18:57.351278+00:00",
+        "page": 2,
+        "passage_summary": "Section 3.3 defines the liquid-asset basket",
+        "source_doc": "sample_fund_guidelines.pdf"
+      },
+      "source": "AssetClass:singapore_government_securities",
+      "target": "Aggregate:liquid_assets"
+    },
+    {
+      "attrs": {},
+      "edge_type": "CONTRIBUTES_TO",
+      "provenance": {
+        "chunk_id": "chunk_sec3_3_liquidity",
+        "extraction_confidence": 0.95,
+        "extraction_method": "rule_based",
+        "ingested_at": "2026-06-23T04:18:57.351290+00:00",
+        "page": 2,
+        "passage_summary": "Section 3.3 defines the liquid-asset basket",
+        "source_doc": "sample_fund_guidelines.pdf"
+      },
+      "source": "AssetClass:mas_bills",
+      "target": "Aggregate:liquid_assets"
+    },
+    {
+      "attrs": {},
+      "edge_type": "CONTRIBUTES_TO",
+      "provenance": {
+        "chunk_id": "chunk_sec2_nonig_note",
+        "extraction_confidence": 0.95,
+        "extraction_method": "rule_based",
+        "ingested_at": "2026-06-23T04:18:57.351230+00:00",
+        "page": 2,
+        "passage_summary": "Same note defines HY + StructCredit as contributors",
+        "source_doc": "sample_fund_guidelines.pdf"
+      },
+      "source": "AssetClass:high_yield_bonds",
+      "target": "Aggregate:non_ig"
+    },
+    {
+      "attrs": {},
+      "edge_type": "CONTRIBUTES_TO",
+      "provenance": {
+        "chunk_id": "chunk_sec2_nonig_note",
+        "extraction_confidence": 0.95,
+        "extraction_method": "rule_based",
+        "ingested_at": "2026-06-23T04:18:57.351249+00:00",
+        "page": 2,
+        "passage_summary": "Same note defines HY + StructCredit as contributors",
+        "source_doc": "sample_fund_guidelines.pdf"
+      },
+      "source": "AssetClass:structured_credit_abs_mbs",
+      "target": "Aggregate:non_ig"
+    },
+    {
+      "attrs": {},
+      "edge_type": "CONTRIBUTES_TO",
+      "provenance": {
+        "chunk_id": "chunk_sec3_3_liquidity",
+        "extraction_confidence": 0.95,
+        "extraction_method": "rule_based",
+        "ingested_at": "2026-06-23T04:18:57.351311+00:00",
+        "page": 2,
+        "passage_summary": "Section 3.3 defines the liquid-asset basket",
+        "source_doc": "sample_fund_guidelines.pdf"
+      },
+      "source": "AssetClass:cash_and_cash_equivalents",
+      "target": "Aggregate:liquid_assets"
+    },
+    {
+      "attrs": {},
+      "edge_type": "TRIGGERS",
+      "provenance": {
+        "chunk_id": "chunk_sec3_1_duration",
+        "extraction_confidence": 0.95,
+        "extraction_method": "rule_based",
+        "ingested_at": "2026-06-23T04:18:57.351342+00:00",
+        "page": 2,
+        "passage_summary": "Section 3.1 risk table row",
+        "source_doc": "sample_fund_guidelines.pdf"
+      },
+      "source": "RiskMetric:modified_duration",
+      "target": "BreachAction:duration_breach"
+    },
+    {
+      "attrs": {},
+      "edge_type": "TRIGGERS",
+      "provenance": {
+        "chunk_id": "chunk_sec3_1_dv01",
+        "extraction_confidence": 0.95,
+        "extraction_method": "rule_based",
+        "ingested_at": "2026-06-23T04:18:57.351373+00:00",
+        "page": 2,
+        "passage_summary": "Section 3.1 risk table row",
+        "source_doc": "sample_fund_guidelines.pdf"
+      },
+      "source": "RiskMetric:dv01",
+      "target": "BreachAction:dv01_breach"
+    },
+    {
+      "attrs": {},
+      "edge_type": "BELONGS_TO",
+      "provenance": {
+        "chunk_id": "csv_row_2",
+        "extraction_confidence": 1.0,
+        "extraction_method": "rule_based",
+        "ingested_at": "2026-06-23T04:18:57.351637+00:00",
+        "page": null,
+        "passage_summary": "SGS-01 asset_class column",
+        "source_doc": "sample_holdings.csv"
+      },
+      "source": "Position:SGS-01",
+      "target": "AssetClass:singapore_government_securities"
+    },
+    {
+      "attrs": {},
+      "edge_type": "ISSUED_BY",
+      "provenance": {
+        "chunk_id": "csv_row_2",
+        "extraction_confidence": 1.0,
+        "extraction_method": "rule_based",
+        "ingested_at": "2026-06-23T04:18:57.351649+00:00",
+        "page": null,
+        "passage_summary": "SGS-01 issuer_name column",
+        "source_doc": "sample_holdings.csv"
+      },
+      "source": "Position:SGS-01",
+      "target": "Issuer:singapore_government"
+    },
+    {
+      "attrs": {},
+      "edge_type": "BELONGS_TO",
+      "provenance": {
+        "chunk_id": "csv_row_3",
+        "extraction_confidence": 1.0,
+        "extraction_method": "rule_based",
+        "ingested_at": "2026-06-23T04:18:57.351685+00:00",
+        "page": null,
+        "passage_summary": "SGS-02 asset_class column",
+        "source_doc": "sample_holdings.csv"
+      },
+      "source": "Position:SGS-02",
+      "target": "AssetClass:singapore_government_securities"
+    },
+    {
+      "attrs": {},
+      "edge_type": "ISSUED_BY",
+      "provenance": {
+        "chunk_id": "csv_row_3",
+        "extraction_confidence": 1.0,
+        "extraction_method": "rule_based",
+        "ingested_at": "2026-06-23T04:18:57.351706+00:00",
+        "page": null,
+        "passage_summary": "SGS-02 issuer_name column",
+        "source_doc": "sample_holdings.csv"
+      },
+      "source": "Position:SGS-02",
+      "target": "Issuer:singapore_government"
+    },
+    {
+      "attrs": {},
+      "edge_type": "BELONGS_TO",
+      "provenance": {
+        "chunk_id": "csv_row_4",
+        "extraction_confidence": 1.0,
+        "extraction_method": "rule_based",
+        "ingested_at": "2026-06-23T04:18:57.351754+00:00",
+        "page": null,
+        "passage_summary": "MAS-01 asset_class column",
+        "source_doc": "sample_holdings.csv"
+      },
+      "source": "Position:MAS-01",
+      "target": "AssetClass:mas_bills"
+    },
+    {
+      "attrs": {},
+      "edge_type": "ISSUED_BY",
+      "provenance": {
+        "chunk_id": "csv_row_4",
+        "extraction_confidence": 1.0,
+        "extraction_method": "rule_based",
+        "ingested_at": "2026-06-23T04:18:57.351764+00:00",
+        "page": null,
+        "passage_summary": "MAS-01 issuer_name column",
+        "source_doc": "sample_holdings.csv"
+      },
+      "source": "Position:MAS-01",
+      "target": "Issuer:monetary_authority_of_singapore"
+    },
+    {
+      "attrs": {},
+      "edge_type": "SUBJECT_TO_CAP",
+      "provenance": {
+        "chunk_id": "chunk_sec3_2_single_issuer",
+        "extraction_confidence": 0.95,
+        "extraction_method": "rule_based",
+        "ingested_at": "2026-06-23T04:18:57.351791+00:00",
+        "page": 2,
+        "passage_summary": "Section 3.2 - single issuer cap excludes SG govt, applies to corporates",
+        "source_doc": "sample_fund_guidelines.pdf"
+      },
+      "source": "Issuer:changi_logistics_pte_ltd",
+      "target": "Concentration:single_issuer"
+    },
+    {
+      "attrs": {},
+      "edge_type": "BELONGS_TO",
+      "provenance": {
+        "chunk_id": "csv_row_5",
+        "extraction_confidence": 1.0,
+        "extraction_method": "rule_based",
+        "ingested_at": "2026-06-23T04:18:57.351813+00:00",
+        "page": null,
+        "passage_summary": "COR-01 asset_class column",
+        "source_doc": "sample_holdings.csv"
+      },
+      "source": "Position:COR-01",
+      "target": "AssetClass:investment_grade_corporate_bonds"
+    },
+    {
+      "attrs": {},
+      "edge_type": "ISSUED_BY",
+      "provenance": {
+        "chunk_id": "csv_row_5",
+        "extraction_confidence": 1.0,
+        "extraction_method": "rule_based",
+        "ingested_at": "2026-06-23T04:18:57.351825+00:00",
+        "page": null,
+        "passage_summary": "COR-01 issuer_name column",
+        "source_doc": "sample_holdings.csv"
+      },
+      "source": "Position:COR-01",
+      "target": "Issuer:changi_logistics_pte_ltd"
+    },
+    {
+      "attrs": {},
+      "edge_type": "SUBJECT_TO_CAP",
+      "provenance": {
+        "chunk_id": "chunk_sec3_2_single_issuer",
+        "extraction_confidence": 0.95,
+        "extraction_method": "rule_based",
+        "ingested_at": "2026-06-23T04:18:57.351848+00:00",
+        "page": 2,
+        "passage_summary": "Section 3.2 - single issuer cap excludes SG govt, applies to corporates",
+        "source_doc": "sample_fund_guidelines.pdf"
+      },
+      "source": "Issuer:lion_city_bank",
+      "target": "Concentration:single_issuer"
+    },
+    {
+      "attrs": {},
+      "edge_type": "BELONGS_TO",
+      "provenance": {
+        "chunk_id": "csv_row_6",
+        "extraction_confidence": 1.0,
+        "extraction_method": "rule_based",
+        "ingested_at": "2026-06-23T04:18:57.351868+00:00",
+        "page": null,
+        "passage_summary": "COR-02 asset_class column",
+        "source_doc": "sample_holdings.csv"
+      },
+      "source": "Position:COR-02",
+      "target": "AssetClass:investment_grade_corporate_bonds"
+    },
+    {
+      "attrs": {},
+      "edge_type": "ISSUED_BY",
+      "provenance": {
+        "chunk_id": "csv_row_6",
+        "extraction_confidence": 1.0,
+        "extraction_method": "rule_based",
+        "ingested_at": "2026-06-23T04:18:57.351878+00:00",
+        "page": null,
+        "passage_summary": "COR-02 issuer_name column",
+        "source_doc": "sample_holdings.csv"
+      },
+      "source": "Position:COR-02",
+      "target": "Issuer:lion_city_bank"
+    },
+    {
+      "attrs": {},
+      "edge_type": "ROLLS_UP_TO",
+      "provenance": {
+        "chunk_id": "csv_row_7",
+        "extraction_confidence": 1.0,
+        "extraction_method": "rule_based",
+        "ingested_at": "2026-06-23T04:18:57.351922+00:00",
+        "page": null,
+        "passage_summary": "Redhill Power Pte Ltd rolls up to Redhill Holdings",
+        "source_doc": "sample_holdings.csv"
+      },
+      "source": "Issuer:redhill_power_pte_ltd",
+      "target": "Issuer:redhill_holdings"
+    },
+    {
+      "attrs": {},
+      "edge_type": "SUBJECT_TO_CAP",
+      "provenance": {
+        "chunk_id": "chunk_sec3_2_gre",
+        "extraction_confidence": 0.95,
+        "extraction_method": "rule_based",
+        "ingested_at": "2026-06-23T04:18:57.351932+00:00",
+        "page": 2,
+        "passage_summary": "Section 3.2 - GRE issuers capped at 12% per issuer (Firm A grouping)",
+        "source_doc": "sample_fund_guidelines.pdf"
+      },
+      "source": "Issuer:redhill_power_pte_ltd",
+      "target": "Concentration:gre"
+    },
+    {
+      "attrs": {},
+      "edge_type": "SUBJECT_TO_CAP",
+      "provenance": {
+        "chunk_id": "chunk_sec3_2_gre",
+        "extraction_confidence": 0.95,
+        "extraction_method": "rule_based",
+        "ingested_at": "2026-06-23T04:18:57.351913+00:00",
+        "page": 2,
+        "passage_summary": "Section 3.2 - GRE cap applies at parent-issuer level (Firm B grouping)",
+        "source_doc": "sample_fund_guidelines.pdf"
+      },
+      "source": "Issuer:redhill_holdings",
+      "target": "Concentration:gre"
+    },
+    {
+      "attrs": {},
+      "edge_type": "BELONGS_TO",
+      "provenance": {
+        "chunk_id": "csv_row_7",
+        "extraction_confidence": 1.0,
+        "extraction_method": "rule_based",
+        "ingested_at": "2026-06-23T04:18:57.351952+00:00",
+        "page": null,
+        "passage_summary": "COR-03 asset_class column",
+        "source_doc": "sample_holdings.csv"
+      },
+      "source": "Position:COR-03",
+      "target": "AssetClass:investment_grade_corporate_bonds"
+    },
+    {
+      "attrs": {},
+      "edge_type": "ISSUED_BY",
+      "provenance": {
+        "chunk_id": "csv_row_7",
+        "extraction_confidence": 1.0,
+        "extraction_method": "rule_based",
+        "ingested_at": "2026-06-23T04:18:57.351962+00:00",
+        "page": null,
+        "passage_summary": "COR-03 issuer_name column",
+        "source_doc": "sample_holdings.csv"
+      },
+      "source": "Position:COR-03",
+      "target": "Issuer:redhill_power_pte_ltd"
+    },
+    {
+      "attrs": {},
+      "edge_type": "ROLLS_UP_TO",
+      "provenance": {
+        "chunk_id": "csv_row_8",
+        "extraction_confidence": 1.0,
+        "extraction_method": "rule_based",
+        "ingested_at": "2026-06-23T04:18:57.351987+00:00",
+        "page": null,
+        "passage_summary": "Redhill Transport Pte Ltd rolls up to Redhill Holdings",
+        "source_doc": "sample_holdings.csv"
+      },
+      "source": "Issuer:redhill_transport_pte_ltd",
+      "target": "Issuer:redhill_holdings"
+    },
+    {
+      "attrs": {},
+      "edge_type": "SUBJECT_TO_CAP",
+      "provenance": {
+        "chunk_id": "chunk_sec3_2_gre",
+        "extraction_confidence": 0.95,
+        "extraction_method": "rule_based",
+        "ingested_at": "2026-06-23T04:18:57.351996+00:00",
+        "page": 2,
+        "passage_summary": "Section 3.2 - GRE issuers capped at 12% per issuer (Firm A grouping)",
+        "source_doc": "sample_fund_guidelines.pdf"
+      },
+      "source": "Issuer:redhill_transport_pte_ltd",
+      "target": "Concentration:gre"
+    },
+    {
+      "attrs": {},
+      "edge_type": "BELONGS_TO",
+      "provenance": {
+        "chunk_id": "csv_row_8",
+        "extraction_confidence": 1.0,
+        "extraction_method": "rule_based",
+        "ingested_at": "2026-06-23T04:18:57.352015+00:00",
+        "page": null,
+        "passage_summary": "COR-04 asset_class column",
+        "source_doc": "sample_holdings.csv"
+      },
+      "source": "Position:COR-04",
+      "target": "AssetClass:investment_grade_corporate_bonds"
+    },
+    {
+      "attrs": {},
+      "edge_type": "ISSUED_BY",
+      "provenance": {
+        "chunk_id": "csv_row_8",
+        "extraction_confidence": 1.0,
+        "extraction_method": "rule_based",
+        "ingested_at": "2026-06-23T04:18:57.352025+00:00",
+        "page": null,
+        "passage_summary": "COR-04 issuer_name column",
+        "source_doc": "sample_holdings.csv"
+      },
+      "source": "Position:COR-04",
+      "target": "Issuer:redhill_transport_pte_ltd"
+    },
+    {
+      "attrs": {},
+      "edge_type": "SUBJECT_TO_CAP",
+      "provenance": {
+        "chunk_id": "chunk_sec3_2_single_issuer",
+        "extraction_confidence": 0.95,
+        "extraction_method": "rule_based",
+        "ingested_at": "2026-06-23T04:18:57.352049+00:00",
+        "page": 2,
+        "passage_summary": "Section 3.2 - single issuer cap excludes SG govt, applies to corporates",
+        "source_doc": "sample_fund_guidelines.pdf"
+      },
+      "source": "Issuer:marina_bay_resorts_ltd",
+      "target": "Concentration:single_issuer"
+    },
+    {
+      "attrs": {},
+      "edge_type": "BELONGS_TO",
+      "provenance": {
+        "chunk_id": "csv_row_9",
+        "extraction_confidence": 1.0,
+        "extraction_method": "rule_based",
+        "ingested_at": "2026-06-23T04:18:57.352068+00:00",
+        "page": null,
+        "passage_summary": "COR-05 asset_class column",
+        "source_doc": "sample_holdings.csv"
+      },
+      "source": "Position:COR-05",
+      "target": "AssetClass:investment_grade_corporate_bonds"
+    },
+    {
+      "attrs": {},
+      "edge_type": "ISSUED_BY",
+      "provenance": {
+        "chunk_id": "csv_row_9",
+        "extraction_confidence": 1.0,
+        "extraction_method": "rule_based",
+        "ingested_at": "2026-06-23T04:18:57.352077+00:00",
+        "page": null,
+        "passage_summary": "COR-05 issuer_name column",
+        "source_doc": "sample_holdings.csv"
+      },
+      "source": "Position:COR-05",
+      "target": "Issuer:marina_bay_resorts_ltd"
+    },
+    {
+      "attrs": {},
+      "edge_type": "SUBJECT_TO_CAP",
+      "provenance": {
+        "chunk_id": "chunk_sec3_2_single_issuer",
+        "extraction_confidence": 0.95,
+        "extraction_method": "rule_based",
+        "ingested_at": "2026-06-23T04:18:57.352100+00:00",
+        "page": 2,
+        "passage_summary": "Section 3.2 - single issuer cap excludes SG govt, applies to corporates",
+        "source_doc": "sample_fund_guidelines.pdf"
+      },
+      "source": "Issuer:garuda_energy_tbk",
+      "target": "Concentration:single_issuer"
+    },
+    {
+      "attrs": {},
+      "edge_type": "BELONGS_TO",
+      "provenance": {
+        "chunk_id": "csv_row_10",
+        "extraction_confidence": 1.0,
+        "extraction_method": "rule_based",
+        "ingested_at": "2026-06-23T04:18:57.352119+00:00",
+        "page": null,
+        "passage_summary": "HY-01 asset_class column",
+        "source_doc": "sample_holdings.csv"
+      },
+      "source": "Position:HY-01",
+      "target": "AssetClass:high_yield_bonds"
+    },
+    {
+      "attrs": {},
+      "edge_type": "ISSUED_BY",
+      "provenance": {
+        "chunk_id": "csv_row_10",
+        "extraction_confidence": 1.0,
+        "extraction_method": "rule_based",
+        "ingested_at": "2026-06-23T04:18:57.352135+00:00",
+        "page": null,
+        "passage_summary": "HY-01 issuer_name column",
+        "source_doc": "sample_holdings.csv"
+      },
+      "source": "Position:HY-01",
+      "target": "Issuer:garuda_energy_tbk"
+    },
+    {
+      "attrs": {},
+      "edge_type": "SUBJECT_TO_CAP",
+      "provenance": {
+        "chunk_id": "chunk_sec3_2_single_issuer",
+        "extraction_confidence": 0.95,
+        "extraction_method": "rule_based",
+        "ingested_at": "2026-06-23T04:18:57.352157+00:00",
+        "page": 2,
+        "passage_summary": "Section 3.2 - single issuer cap excludes SG govt, applies to corporates",
+        "source_doc": "sample_fund_guidelines.pdf"
+      },
+      "source": "Issuer:siam_petro_pcl",
+      "target": "Concentration:single_issuer"
+    },
+    {
+      "attrs": {},
+      "edge_type": "BELONGS_TO",
+      "provenance": {
+        "chunk_id": "csv_row_11",
+        "extraction_confidence": 1.0,
+        "extraction_method": "rule_based",
+        "ingested_at": "2026-06-23T04:18:57.352176+00:00",
+        "page": null,
+        "passage_summary": "HY-02 asset_class column",
+        "source_doc": "sample_holdings.csv"
+      },
+      "source": "Position:HY-02",
+      "target": "AssetClass:high_yield_bonds"
+    },
+    {
+      "attrs": {},
+      "edge_type": "ISSUED_BY",
+      "provenance": {
+        "chunk_id": "csv_row_11",
+        "extraction_confidence": 1.0,
+        "extraction_method": "rule_based",
+        "ingested_at": "2026-06-23T04:18:57.352186+00:00",
+        "page": null,
+        "passage_summary": "HY-02 issuer_name column",
+        "source_doc": "sample_holdings.csv"
+      },
+      "source": "Position:HY-02",
+      "target": "Issuer:siam_petro_pcl"
+    },
+    {
+      "attrs": {},
+      "edge_type": "SUBJECT_TO_CAP",
+      "provenance": {
+        "chunk_id": "chunk_sec3_2_single_issuer",
+        "extraction_confidence": 0.95,
+        "extraction_method": "rule_based",
+        "ingested_at": "2026-06-23T04:18:57.352209+00:00",
+        "page": 2,
+        "passage_summary": "Section 3.2 - single issuer cap excludes SG govt, applies to corporates",
+        "source_doc": "sample_fund_guidelines.pdf"
+      },
+      "source": "Issuer:pacific_telecom_corp",
+      "target": "Concentration:single_issuer"
+    },
+    {
+      "attrs": {},
+      "edge_type": "BELONGS_TO",
+      "provenance": {
+        "chunk_id": "csv_row_12",
+        "extraction_confidence": 1.0,
+        "extraction_method": "rule_based",
+        "ingested_at": "2026-06-23T04:18:57.352228+00:00",
+        "page": null,
+        "passage_summary": "FX-01 asset_class column",
+        "source_doc": "sample_holdings.csv"
+      },
+      "source": "Position:FX-01",
+      "target": "AssetClass:foreign_currency_bonds_hedged"
+    },
+    {
+      "attrs": {},
+      "edge_type": "ISSUED_BY",
+      "provenance": {
+        "chunk_id": "csv_row_12",
+        "extraction_confidence": 1.0,
+        "extraction_method": "rule_based",
+        "ingested_at": "2026-06-23T04:18:57.352238+00:00",
+        "page": null,
+        "passage_summary": "FX-01 issuer_name column",
+        "source_doc": "sample_holdings.csv"
+      },
+      "source": "Position:FX-01",
+      "target": "Issuer:pacific_telecom_corp"
+    },
+    {
+      "attrs": {},
+      "edge_type": "BELONGS_TO",
+      "provenance": {
+        "chunk_id": "csv_row_13",
+        "extraction_confidence": 1.0,
+        "extraction_method": "rule_based",
+        "ingested_at": "2026-06-23T04:18:57.352271+00:00",
+        "page": null,
+        "passage_summary": "SC-01 asset_class column",
+        "source_doc": "sample_holdings.csv"
+      },
+      "source": "Position:SC-01",
+      "target": "AssetClass:structured_credit_abs_mbs"
+    },
+    {
+      "attrs": {},
+      "edge_type": "ISSUED_BY",
+      "provenance": {
+        "chunk_id": "csv_row_13",
+        "extraction_confidence": 1.0,
+        "extraction_method": "rule_based",
+        "ingested_at": "2026-06-23T04:18:57.352280+00:00",
+        "page": null,
+        "passage_summary": "SC-01 issuer_name column",
+        "source_doc": "sample_holdings.csv"
+      },
+      "source": "Position:SC-01",
+      "target": "Issuer:harbour_abs_trust"
+    },
+    {
+      "attrs": {},
+      "edge_type": "BELONGS_TO",
+      "provenance": {
+        "chunk_id": "csv_row_14",
+        "extraction_confidence": 1.0,
+        "extraction_method": "rule_based",
+        "ingested_at": "2026-06-23T04:18:57.352332+00:00",
+        "page": null,
+        "passage_summary": "CASH-01 asset_class column",
+        "source_doc": "sample_holdings.csv"
+      },
+      "source": "Position:CASH-01",
+      "target": "AssetClass:cash_and_cash_equivalents"
+    },
+    {
+      "attrs": {},
+      "edge_type": "ISSUED_BY",
+      "provenance": {
+        "chunk_id": "csv_row_14",
+        "extraction_confidence": 1.0,
+        "extraction_method": "rule_based",
+        "ingested_at": "2026-06-23T04:18:57.352342+00:00",
+        "page": null,
+        "passage_summary": "CASH-01 issuer_name column",
+        "source_doc": "sample_holdings.csv"
+      },
+      "source": "Position:CASH-01",
+      "target": "Issuer:house_cash"
+    }
+  ],
+  "nodes": [
+    {
+      "attrs": {
+        "base_currency": "SGD",
+        "name": "Meridian Fixed Income Fund"
+      },
+      "id": "Fund:meridian",
+      "node_type": "Fund",
+      "provenance": {
+        "chunk_id": "chunk_sec1_overview",
+        "extraction_confidence": 1.0,
+        "extraction_method": "rule_based",
+        "ingested_at": "2026-06-23T04:18:57.351077+00:00",
+        "page": 1,
+        "passage_summary": "Section 1 - Fund Overview",
+        "source_doc": "sample_fund_guidelines.pdf"
+      }
+    },
+    {
+      "attrs": {
+        "max_pct": 60,
+        "min_pct": 20,
+        "name": "Singapore Government Securities"
+      },
+      "id": "AssetClass:singapore_government_securities",
+      "node_type": "AssetClass",
+      "provenance": {
+        "chunk_id": "chunk_sec2_sgs",
+        "extraction_confidence": 0.95,
+        "extraction_method": "rule_based",
+        "ingested_at": "2026-06-23T04:18:57.351130+00:00",
+        "page": 1,
+        "passage_summary": "Section 2 allocation table - Singapore Government Securities (20-60% of NAV)",
+        "source_doc": "sample_fund_guidelines.pdf"
+      }
+    },
+    {
+      "attrs": {
+        "max_pct": 40,
+        "min_pct": 0,
+        "name": "MAS Bills"
+      },
+      "id": "AssetClass:mas_bills",
+      "node_type": "AssetClass",
+      "provenance": {
+        "chunk_id": "chunk_sec2_masbills",
+        "extraction_confidence": 0.95,
+        "extraction_method": "rule_based",
+        "ingested_at": "2026-06-23T04:18:57.351151+00:00",
+        "page": 1,
+        "passage_summary": "Section 2 allocation table - MAS Bills (0-40% of NAV)",
+        "source_doc": "sample_fund_guidelines.pdf"
+      }
+    },
+    {
+      "attrs": {
+        "max_pct": 50,
+        "min_pct": 10,
+        "name": "Investment Grade Corporate Bonds"
+      },
+      "id": "AssetClass:investment_grade_corporate_bonds",
+      "node_type": "AssetClass",
+      "provenance": {
+        "chunk_id": "chunk_sec2_igcorp",
+        "extraction_confidence": 0.95,
+        "extraction_method": "rule_based",
+        "ingested_at": "2026-06-23T04:18:57.351165+00:00",
+        "page": 1,
+        "passage_summary": "Section 2 allocation table - Investment Grade Corporate Bonds (10-50% of NAV)",
+        "source_doc": "sample_fund_guidelines.pdf"
+      }
+    },
+    {
+      "attrs": {
+        "max_pct": 15,
+        "min_pct": 0,
+        "name": "High Yield Bonds"
+      },
+      "id": "AssetClass:high_yield_bonds",
+      "node_type": "AssetClass",
+      "provenance": {
+        "chunk_id": "chunk_sec2_hy",
+        "extraction_confidence": 0.95,
+        "extraction_method": "rule_based",
+        "ingested_at": "2026-06-23T04:18:57.351176+00:00",
+        "page": 1,
+        "passage_summary": "Section 2 allocation table - High Yield Bonds (0-15% of NAV)",
+        "source_doc": "sample_fund_guidelines.pdf"
+      }
+    },
+    {
+      "attrs": {
+        "max_pct": 20,
+        "min_pct": 0,
+        "name": "Foreign Currency Bonds (hedged)"
+      },
+      "id": "AssetClass:foreign_currency_bonds_hedged",
+      "node_type": "AssetClass",
+      "provenance": {
+        "chunk_id": "chunk_sec2_fxbonds",
+        "extraction_confidence": 0.95,
+        "extraction_method": "rule_based",
+        "ingested_at": "2026-06-23T04:18:57.351187+00:00",
+        "page": 2,
+        "passage_summary": "Section 2 allocation table - Foreign Currency Bonds (hedged) (0-20% of NAV)",
+        "source_doc": "sample_fund_guidelines.pdf"
+      }
+    },
+    {
+      "attrs": {
+        "max_pct": 10,
+        "min_pct": 0,
+        "name": "Structured Credit (ABS/MBS)"
+      },
+      "id": "AssetClass:structured_credit_abs_mbs",
+      "node_type": "AssetClass",
+      "provenance": {
+        "chunk_id": "chunk_sec2_structcredit",
+        "extraction_confidence": 0.95,
+        "extraction_method": "rule_based",
+        "ingested_at": "2026-06-23T04:18:57.351198+00:00",
+        "page": 2,
+        "passage_summary": "Section 2 allocation table - Structured Credit (ABS/MBS) (0-10% of NAV)",
+        "source_doc": "sample_fund_guidelines.pdf"
+      }
+    },
+    {
+      "attrs": {
+        "max_pct": 25,
+        "min_pct": 5,
+        "name": "Cash & Cash Equivalents"
+      },
+      "id": "AssetClass:cash_and_cash_equivalents",
+      "node_type": "AssetClass",
+      "provenance": {
+        "chunk_id": "chunk_sec2_cash",
+        "extraction_confidence": 0.95,
+        "extraction_method": "rule_based",
+        "ingested_at": "2026-06-23T04:18:57.351208+00:00",
+        "page": 2,
+        "passage_summary": "Section 2 allocation table - Cash & Cash Equivalents (5-25% of NAV)",
+        "source_doc": "sample_fund_guidelines.pdf"
+      }
+    },
+    {
+      "attrs": {
+        "max_pct": 20,
+        "name": "Aggregate non-investment-grade exposure"
+      },
+      "id": "Aggregate:non_ig",
+      "node_type": "Aggregate",
+      "provenance": {
+        "chunk_id": "chunk_sec2_nonig_note",
+        "extraction_confidence": 0.95,
+        "extraction_method": "rule_based",
+        "ingested_at": "2026-06-23T04:18:57.351217+00:00",
+        "page": 2,
+        "passage_summary": "Section 2 note - aggregate HY + structured credit exposure cap 20% of NAV",
+        "source_doc": "sample_fund_guidelines.pdf"
+      }
+    },
+    {
+      "attrs": {
+        "min_pct": 25,
+        "min_pct_stress": 35,
+        "name": "Liquid assets ratio"
+      },
+      "id": "Aggregate:liquid_assets",
+      "node_type": "Aggregate",
+      "provenance": {
+        "chunk_id": "chunk_sec3_3_liquidity",
+        "extraction_confidence": 0.95,
+        "extraction_method": "rule_based",
+        "ingested_at": "2026-06-23T04:18:57.351262+00:00",
+        "page": 2,
+        "passage_summary": "Section 3.3 - SGS + MAS Bills + Cash must be >= 25% NAV (normal), 35% (stress)",
+        "source_doc": "sample_fund_guidelines.pdf"
+      }
+    },
+    {
+      "attrs": {
+        "max": 6.5,
+        "min": 2.0,
+        "name": "Modified Duration",
+        "unit": "years"
+      },
+      "id": "RiskMetric:modified_duration",
+      "node_type": "RiskMetric",
+      "provenance": {
+        "chunk_id": "chunk_sec3_1_duration",
+        "extraction_confidence": 0.95,
+        "extraction_method": "rule_based",
+        "ingested_at": "2026-06-23T04:18:57.351322+00:00",
+        "page": 2,
+        "passage_summary": "Section 3.1 - Modified Duration limit 2.0-6.5 years",
+        "source_doc": "sample_fund_guidelines.pdf"
+      }
+    },
+    {
+      "attrs": {
+        "description": "PM notification within 1 hour",
+        "owner": "Portfolio Manager"
+      },
+      "id": "BreachAction:duration_breach",
+      "node_type": "BreachAction",
+      "provenance": {
+        "chunk_id": "chunk_sec3_1_duration",
+        "extraction_confidence": 0.95,
+        "extraction_method": "rule_based",
+        "ingested_at": "2026-06-23T04:18:57.351333+00:00",
+        "page": 2,
+        "passage_summary": "Section 3.1 - Breach Action column for Modified Duration",
+        "source_doc": "sample_fund_guidelines.pdf"
+      }
+    },
+    {
+      "attrs": {
+        "max": 85000,
+        "name": "Portfolio DV01",
+        "unit": "SGD per bp"
+      },
+      "id": "RiskMetric:dv01",
+      "node_type": "RiskMetric",
+      "provenance": {
+        "chunk_id": "chunk_sec3_1_dv01",
+        "extraction_confidence": 0.95,
+        "extraction_method": "rule_based",
+        "ingested_at": "2026-06-23T04:18:57.351353+00:00",
+        "page": 2,
+        "passage_summary": "Section 3.1 - Portfolio DV01 limit SGD 85,000 per bp",
+        "source_doc": "sample_fund_guidelines.pdf"
+      }
+    },
+    {
+      "attrs": {
+        "description": "Risk Committee alert",
+        "owner": "Risk Committee"
+      },
+      "id": "BreachAction:dv01_breach",
+      "node_type": "BreachAction",
+      "provenance": {
+        "chunk_id": "chunk_sec3_1_dv01",
+        "extraction_confidence": 0.95,
+        "extraction_method": "rule_based",
+        "ingested_at": "2026-06-23T04:18:57.351364+00:00",
+        "page": 2,
+        "passage_summary": "Section 3.1 - Breach Action column for DV01",
+        "source_doc": "sample_fund_guidelines.pdf"
+      }
+    },
+    {
+      "attrs": {
+        "max_pct": 8,
+        "name": "Single issuer concentration (ex-SG govt)"
+      },
+      "id": "Concentration:single_issuer",
+      "node_type": "Aggregate",
+      "provenance": {
+        "chunk_id": "chunk_sec3_2_single_issuer",
+        "extraction_confidence": 0.95,
+        "extraction_method": "rule_based",
+        "ingested_at": "2026-06-23T04:18:57.351382+00:00",
+        "page": 2,
+        "passage_summary": "Section 3.2 - no single issuer (excl. Singapore Govt) > 8% of NAV",
+        "source_doc": "sample_fund_guidelines.pdf"
+      }
+    },
+    {
+      "attrs": {
+        "max_pct": 12,
+        "name": "GRE concentration"
+      },
+      "id": "Concentration:gre",
+      "node_type": "Aggregate",
+      "provenance": {
+        "chunk_id": "chunk_sec3_2_gre",
+        "extraction_confidence": 0.95,
+        "extraction_method": "rule_based",
+        "ingested_at": "2026-06-23T04:18:57.351391+00:00",
+        "page": 2,
+        "passage_summary": "Section 3.2 - government-related entities capped at 12% per issuer",
+        "source_doc": "sample_fund_guidelines.pdf"
+      }
+    },
+    {
+      "attrs": {
+        "credit_rating": "AAA",
+        "downgraded_from": null,
+        "issuer_type": "government",
+        "name": "Singapore Government",
+        "parent_issuer": null
+      },
+      "id": "Issuer:singapore_government",
+      "node_type": "Issuer",
+      "provenance": {
+        "chunk_id": "csv_row_2",
+        "extraction_confidence": 1.0,
+        "extraction_method": "rule_based",
+        "ingested_at": "2026-06-23T04:18:57.351596+00:00",
+        "page": null,
+        "passage_summary": "holdings row for issuer Singapore Government",
+        "source_doc": "sample_holdings.csv"
+      }
+    },
+    {
+      "attrs": {
+        "instrument_id": "SGS-01",
+        "instrument_name": "SGS 2.5% 2030",
+        "market_value_sgd": 20000000.0,
+        "modified_duration": 5.0
+      },
+      "id": "Position:SGS-01",
+      "node_type": "Position",
+      "provenance": {
+        "chunk_id": "csv_row_2",
+        "extraction_confidence": 1.0,
+        "extraction_method": "rule_based",
+        "ingested_at": "2026-06-23T04:18:57.351626+00:00",
+        "page": null,
+        "passage_summary": "holdings row SGS-01",
+        "source_doc": "sample_holdings.csv"
+      }
+    },
+    {
+      "attrs": {
+        "instrument_id": "SGS-02",
+        "instrument_name": "SGS 3.0% 2034",
+        "market_value_sgd": 15000000.0,
+        "modified_duration": 5.0
+      },
+      "id": "Position:SGS-02",
+      "node_type": "Position",
+      "provenance": {
+        "chunk_id": "csv_row_3",
+        "extraction_confidence": 1.0,
+        "extraction_method": "rule_based",
+        "ingested_at": "2026-06-23T04:18:57.351672+00:00",
+        "page": null,
+        "passage_summary": "holdings row SGS-02",
+        "source_doc": "sample_holdings.csv"
+      }
+    },
+    {
+      "attrs": {
+        "credit_rating": "AAA",
+        "downgraded_from": null,
+        "issuer_type": "government",
+        "name": "Monetary Authority of Singapore",
+        "parent_issuer": null
+      },
+      "id": "Issuer:monetary_authority_of_singapore",
+      "node_type": "Issuer",
+      "provenance": {
+        "chunk_id": "csv_row_4",
+        "extraction_confidence": 1.0,
+        "extraction_method": "rule_based",
+        "ingested_at": "2026-06-23T04:18:57.351728+00:00",
+        "page": null,
+        "passage_summary": "holdings row for issuer Monetary Authority of Singapore",
+        "source_doc": "sample_holdings.csv"
+      }
+    },
+    {
+      "attrs": {
+        "instrument_id": "MAS-01",
+        "instrument_name": "MAS Bill 12W",
+        "market_value_sgd": 8000000.0,
+        "modified_duration": 0.3
+      },
+      "id": "Position:MAS-01",
+      "node_type": "Position",
+      "provenance": {
+        "chunk_id": "csv_row_4",
+        "extraction_confidence": 1.0,
+        "extraction_method": "rule_based",
+        "ingested_at": "2026-06-23T04:18:57.351744+00:00",
+        "page": null,
+        "passage_summary": "holdings row MAS-01",
+        "source_doc": "sample_holdings.csv"
+      }
+    },
+    {
+      "attrs": {
+        "credit_rating": "BBB+",
+        "downgraded_from": null,
+        "issuer_type": "corporate",
+        "name": "Changi Logistics Pte Ltd",
+        "parent_issuer": null
+      },
+      "id": "Issuer:changi_logistics_pte_ltd",
+      "node_type": "Issuer",
+      "provenance": {
+        "chunk_id": "csv_row_5",
+        "extraction_confidence": 1.0,
+        "extraction_method": "rule_based",
+        "ingested_at": "2026-06-23T04:18:57.351780+00:00",
+        "page": null,
+        "passage_summary": "holdings row for issuer Changi Logistics Pte Ltd",
+        "source_doc": "sample_holdings.csv"
+      }
+    },
+    {
+      "attrs": {
+        "instrument_id": "COR-01",
+        "instrument_name": "Changi Logistics 3.2% 2029",
+        "market_value_sgd": 8000000.0,
+        "modified_duration": 4.5
+      },
+      "id": "Position:COR-01",
+      "node_type": "Position",
+      "provenance": {
+        "chunk_id": "csv_row_5",
+        "extraction_confidence": 1.0,
+        "extraction_method": "rule_based",
+        "ingested_at": "2026-06-23T04:18:57.351804+00:00",
+        "page": null,
+        "passage_summary": "holdings row COR-01",
+        "source_doc": "sample_holdings.csv"
+      }
+    },
+    {
+      "attrs": {
+        "credit_rating": "A-",
+        "downgraded_from": null,
+        "issuer_type": "corporate",
+        "name": "Lion City Bank",
+        "parent_issuer": null
+      },
+      "id": "Issuer:lion_city_bank",
+      "node_type": "Issuer",
+      "provenance": {
+        "chunk_id": "csv_row_6",
+        "extraction_confidence": 1.0,
+        "extraction_method": "rule_based",
+        "ingested_at": "2026-06-23T04:18:57.351839+00:00",
+        "page": null,
+        "passage_summary": "holdings row for issuer Lion City Bank",
+        "source_doc": "sample_holdings.csv"
+      }
+    },
+    {
+      "attrs": {
+        "instrument_id": "COR-02",
+        "instrument_name": "Lion City Bank 3.5% 2031",
+        "market_value_sgd": 6000000.0,
+        "modified_duration": 4.5
+      },
+      "id": "Position:COR-02",
+      "node_type": "Position",
+      "provenance": {
+        "chunk_id": "csv_row_6",
+        "extraction_confidence": 1.0,
+        "extraction_method": "rule_based",
+        "ingested_at": "2026-06-23T04:18:57.351860+00:00",
+        "page": null,
+        "passage_summary": "holdings row COR-02",
+        "source_doc": "sample_holdings.csv"
+      }
+    },
+    {
+      "attrs": {
+        "credit_rating": "A",
+        "downgraded_from": null,
+        "issuer_type": "GRE",
+        "name": "Redhill Power Pte Ltd",
+        "parent_issuer": "Redhill Holdings"
+      },
+      "id": "Issuer:redhill_power_pte_ltd",
+      "node_type": "Issuer",
+      "provenance": {
+        "chunk_id": "csv_row_7",
+        "extraction_confidence": 1.0,
+        "extraction_method": "rule_based",
+        "ingested_at": "2026-06-23T04:18:57.351893+00:00",
+        "page": null,
+        "passage_summary": "holdings row for issuer Redhill Power Pte Ltd",
+        "source_doc": "sample_holdings.csv"
+      }
+    },
+    {
+      "attrs": {
+        "issuer_type": "parent_group",
+        "name": "Redhill Holdings"
+      },
+      "id": "Issuer:redhill_holdings",
+      "node_type": "Issuer",
+      "provenance": {
+        "chunk_id": "csv_row_7",
+        "extraction_confidence": 1.0,
+        "extraction_method": "rule_based",
+        "ingested_at": "2026-06-23T04:18:57.351903+00:00",
+        "page": null,
+        "passage_summary": "parent_issuer column points to Redhill Holdings",
+        "source_doc": "sample_holdings.csv"
+      }
+    },
+    {
+      "attrs": {
+        "instrument_id": "COR-03",
+        "instrument_name": "Redhill Power 3.1% 2030",
+        "market_value_sgd": 7000000.0,
+        "modified_duration": 4.5
+      },
+      "id": "Position:COR-03",
+      "node_type": "Position",
+      "provenance": {
+        "chunk_id": "csv_row_7",
+        "extraction_confidence": 1.0,
+        "extraction_method": "rule_based",
+        "ingested_at": "2026-06-23T04:18:57.351943+00:00",
+        "page": null,
+        "passage_summary": "holdings row COR-03",
+        "source_doc": "sample_holdings.csv"
+      }
+    },
+    {
+      "attrs": {
+        "credit_rating": "A",
+        "downgraded_from": null,
+        "issuer_type": "GRE",
+        "name": "Redhill Transport Pte Ltd",
+        "parent_issuer": "Redhill Holdings"
+      },
+      "id": "Issuer:redhill_transport_pte_ltd",
+      "node_type": "Issuer",
+      "provenance": {
+        "chunk_id": "csv_row_8",
+        "extraction_confidence": 1.0,
+        "extraction_method": "rule_based",
+        "ingested_at": "2026-06-23T04:18:57.351976+00:00",
+        "page": null,
+        "passage_summary": "holdings row for issuer Redhill Transport Pte Ltd",
+        "source_doc": "sample_holdings.csv"
+      }
+    },
+    {
+      "attrs": {
+        "instrument_id": "COR-04",
+        "instrument_name": "Redhill Transport 3.0% 2032",
+        "market_value_sgd": 6000000.0,
+        "modified_duration": 4.5
+      },
+      "id": "Position:COR-04",
+      "node_type": "Position",
+      "provenance": {
+        "chunk_id": "csv_row_8",
+        "extraction_confidence": 1.0,
+        "extraction_method": "rule_based",
+        "ingested_at": "2026-06-23T04:18:57.352007+00:00",
+        "page": null,
+        "passage_summary": "holdings row COR-04",
+        "source_doc": "sample_holdings.csv"
+      }
+    },
+    {
+      "attrs": {
+        "credit_rating": "BB",
+        "downgraded_from": "BBB-",
+        "issuer_type": "corporate",
+        "name": "Marina Bay Resorts Ltd",
+        "parent_issuer": null
+      },
+      "id": "Issuer:marina_bay_resorts_ltd",
+      "node_type": "Issuer",
+      "provenance": {
+        "chunk_id": "csv_row_9",
+        "extraction_confidence": 1.0,
+        "extraction_method": "rule_based",
+        "ingested_at": "2026-06-23T04:18:57.352040+00:00",
+        "page": null,
+        "passage_summary": "holdings row for issuer Marina Bay Resorts Ltd",
+        "source_doc": "sample_holdings.csv"
+      }
+    },
+    {
+      "attrs": {
+        "instrument_id": "COR-05",
+        "instrument_name": "Marina Bay Resorts 4.0% 2028",
+        "market_value_sgd": 6000000.0,
+        "modified_duration": 4.5
+      },
+      "id": "Position:COR-05",
+      "node_type": "Position",
+      "provenance": {
+        "chunk_id": "csv_row_9",
+        "extraction_confidence": 1.0,
+        "extraction_method": "rule_based",
+        "ingested_at": "2026-06-23T04:18:57.352059+00:00",
+        "page": null,
+        "passage_summary": "holdings row COR-05",
+        "source_doc": "sample_holdings.csv"
+      }
+    },
+    {
+      "attrs": {
+        "credit_rating": "BB",
+        "downgraded_from": null,
+        "issuer_type": "corporate",
+        "name": "Garuda Energy Tbk",
+        "parent_issuer": null
+      },
+      "id": "Issuer:garuda_energy_tbk",
+      "node_type": "Issuer",
+      "provenance": {
+        "chunk_id": "csv_row_10",
+        "extraction_confidence": 1.0,
+        "extraction_method": "rule_based",
+        "ingested_at": "2026-06-23T04:18:57.352091+00:00",
+        "page": null,
+        "passage_summary": "holdings row for issuer Garuda Energy Tbk",
+        "source_doc": "sample_holdings.csv"
+      }
+    },
+    {
+      "attrs": {
+        "instrument_id": "HY-01",
+        "instrument_name": "APAC Yield 5.5% 2027",
+        "market_value_sgd": 5000000.0,
+        "modified_duration": 3.0
+      },
+      "id": "Position:HY-01",
+      "node_type": "Position",
+      "provenance": {
+        "chunk_id": "csv_row_10",
+        "extraction_confidence": 1.0,
+        "extraction_method": "rule_based",
+        "ingested_at": "2026-06-23T04:18:57.352111+00:00",
+        "page": null,
+        "passage_summary": "holdings row HY-01",
+        "source_doc": "sample_holdings.csv"
+      }
+    },
+    {
+      "attrs": {
+        "credit_rating": "BB-",
+        "downgraded_from": null,
+        "issuer_type": "corporate",
+        "name": "Siam Petro PCL",
+        "parent_issuer": null
+      },
+      "id": "Issuer:siam_petro_pcl",
+      "node_type": "Issuer",
+      "provenance": {
+        "chunk_id": "csv_row_11",
+        "extraction_confidence": 1.0,
+        "extraction_method": "rule_based",
+        "ingested_at": "2026-06-23T04:18:57.352148+00:00",
+        "page": null,
+        "passage_summary": "holdings row for issuer Siam Petro PCL",
+        "source_doc": "sample_holdings.csv"
+      }
+    },
+    {
+      "attrs": {
+        "instrument_id": "HY-02",
+        "instrument_name": "APAC Yield 6.0% 2026",
+        "market_value_sgd": 4000000.0,
+        "modified_duration": 3.0
+      },
+      "id": "Position:HY-02",
+      "node_type": "Position",
+      "provenance": {
+        "chunk_id": "csv_row_11",
+        "extraction_confidence": 1.0,
+        "extraction_method": "rule_based",
+        "ingested_at": "2026-06-23T04:18:57.352167+00:00",
+        "page": null,
+        "passage_summary": "holdings row HY-02",
+        "source_doc": "sample_holdings.csv"
+      }
+    },
+    {
+      "attrs": {
+        "credit_rating": "BBB",
+        "downgraded_from": null,
+        "issuer_type": "corporate",
+        "name": "Pacific Telecom Corp",
+        "parent_issuer": null
+      },
+      "id": "Issuer:pacific_telecom_corp",
+      "node_type": "Issuer",
+      "provenance": {
+        "chunk_id": "csv_row_12",
+        "extraction_confidence": 1.0,
+        "extraction_method": "rule_based",
+        "ingested_at": "2026-06-23T04:18:57.352199+00:00",
+        "page": null,
+        "passage_summary": "holdings row for issuer Pacific Telecom Corp",
+        "source_doc": "sample_holdings.csv"
+      }
+    },
+    {
+      "attrs": {
+        "instrument_id": "FX-01",
+        "instrument_name": "USD IG Bond (hedged) 3.8% 2030",
+        "market_value_sgd": 5000000.0,
+        "modified_duration": 4.0
+      },
+      "id": "Position:FX-01",
+      "node_type": "Position",
+      "provenance": {
+        "chunk_id": "csv_row_12",
+        "extraction_confidence": 1.0,
+        "extraction_method": "rule_based",
+        "ingested_at": "2026-06-23T04:18:57.352220+00:00",
+        "page": null,
+        "passage_summary": "holdings row FX-01",
+        "source_doc": "sample_holdings.csv"
+      }
+    },
+    {
+      "attrs": {
+        "credit_rating": "AAA",
+        "downgraded_from": null,
+        "issuer_type": "spv",
+        "name": "Harbour ABS Trust",
+        "parent_issuer": null
+      },
+      "id": "Issuer:harbour_abs_trust",
+      "node_type": "Issuer",
+      "provenance": {
+        "chunk_id": "csv_row_13",
+        "extraction_confidence": 1.0,
+        "extraction_method": "rule_based",
+        "ingested_at": "2026-06-23T04:18:57.352252+00:00",
+        "page": null,
+        "passage_summary": "holdings row for issuer Harbour ABS Trust",
+        "source_doc": "sample_holdings.csv"
+      }
+    },
+    {
+      "attrs": {
+        "instrument_id": "SC-01",
+        "instrument_name": "AAA ABS Series 2024-1",
+        "market_value_sgd": 6000000.0,
+        "modified_duration": 2.5
+      },
+      "id": "Position:SC-01",
+      "node_type": "Position",
+      "provenance": {
+        "chunk_id": "csv_row_13",
+        "extraction_confidence": 1.0,
+        "extraction_method": "rule_based",
+        "ingested_at": "2026-06-23T04:18:57.352262+00:00",
+        "page": null,
+        "passage_summary": "holdings row SC-01",
+        "source_doc": "sample_holdings.csv"
+      }
+    },
+    {
+      "attrs": {
+        "credit_rating": null,
+        "downgraded_from": null,
+        "issuer_type": "cash",
+        "name": "House Cash",
+        "parent_issuer": null
+      },
+      "id": "Issuer:house_cash",
+      "node_type": "Issuer",
+      "provenance": {
+        "chunk_id": "csv_row_14",
+        "extraction_confidence": 1.0,
+        "extraction_method": "rule_based",
+        "ingested_at": "2026-06-23T04:18:57.352305+00:00",
+        "page": null,
+        "passage_summary": "holdings row for issuer House Cash",
+        "source_doc": "sample_holdings.csv"
+      }
+    },
+    {
+      "attrs": {
+        "instrument_id": "CASH-01",
+        "instrument_name": "SGD Cash",
+        "market_value_sgd": 4000000.0,
+        "modified_duration": 0.0
+      },
+      "id": "Position:CASH-01",
+      "node_type": "Position",
+      "provenance": {
+        "chunk_id": "csv_row_14",
+        "extraction_confidence": 1.0,
+        "extraction_method": "rule_based",
+        "ingested_at": "2026-06-23T04:18:57.352323+00:00",
+        "page": null,
+        "passage_summary": "holdings row CASH-01",
+        "source_doc": "sample_holdings.csv"
+      }
+    }
+  ]
+}

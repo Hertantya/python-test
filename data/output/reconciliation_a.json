@@ -1,0 +1,339 @@
+{
+  "reconciliation": [
+    {
+      "metric": "Singapore Government Securities",
+      "computed_value": "35.0%",
+      "expected_value": "35.0%",
+      "value_match": true,
+      "computed_status": "OK",
+      "expected_status": "OK",
+      "status_match": true,
+      "delta": 0.0,
+      "result": "PASS"
+    },
+    {
+      "metric": "MAS Bills",
+      "computed_value": "8.0%",
+      "expected_value": "8.0%",
+      "value_match": true,
+      "computed_status": "OK",
+      "expected_status": "OK",
+      "status_match": true,
+      "delta": 0.0,
+      "result": "PASS"
+    },
+    {
+      "metric": "Investment Grade Corporate Bonds",
+      "computed_value": "33.0%",
+      "expected_value": "33.0%",
+      "value_match": true,
+      "computed_status": "OK",
+      "expected_status": "OK",
+      "status_match": true,
+      "delta": 0.0,
+      "result": "PASS"
+    },
+    {
+      "metric": "High Yield Bonds",
+      "computed_value": "9.0%",
+      "expected_value": "9.0%",
+      "value_match": true,
+      "computed_status": "OK",
+      "expected_status": "OK",
+      "status_match": true,
+      "delta": 0.0,
+      "result": "PASS"
+    },
+    {
+      "metric": "Foreign Currency Bonds (hedged)",
+      "computed_value": "5.0%",
+      "expected_value": "5.0%",
+      "value_match": true,
+      "computed_status": "OK",
+      "expected_status": "OK",
+      "status_match": true,
+      "delta": 0.0,
+      "result": "PASS"
+    },
+    {
+      "metric": "Structured Credit (ABS/MBS)",
+      "computed_value": "6.0%",
+      "expected_value": "6.0%",
+      "value_match": true,
+      "computed_status": "OK",
+      "expected_status": "OK",
+      "status_match": true,
+      "delta": 0.0,
+      "result": "PASS"
+    },
+    {
+      "metric": "Cash & Cash Equivalents",
+      "computed_value": "4.0%",
+      "expected_value": "4.0%",
+      "value_match": true,
+      "computed_status": "BREACH",
+      "expected_status": "BREACH",
+      "status_match": true,
+      "delta": 0.0,
+      "result": "PASS"
+    },
+    {
+      "metric": "Aggregate non-IG exposure",
+      "computed_value": "15.0%",
+      "expected_value": "15.0%",
+      "value_match": true,
+      "computed_status": "OK",
+      "expected_status": "OK",
+      "status_match": true,
+      "delta": 0.0,
+      "result": "PASS"
+    },
+    {
+      "metric": "Largest single corporate issuer",
+      "computed_value": "8.0%",
+      "expected_value": "8.0%",
+      "value_match": true,
+      "computed_status": "AT LIMIT",
+      "expected_status": "AT LIMIT",
+      "status_match": true,
+      "delta": 0.0,
+      "result": "PASS"
+    },
+    {
+      "metric": "Largest GRE issuer",
+      "computed_value": "7.0%",
+      "expected_value": "7.0%",
+      "value_match": true,
+      "computed_status": "OK",
+      "expected_status": "OK",
+      "status_match": true,
+      "delta": 0.0,
+      "result": "PASS"
+    },
+    {
+      "metric": "Liquid assets ratio",
+      "computed_value": "47.0%",
+      "expected_value": "47.0%",
+      "value_match": true,
+      "computed_status": "OK",
+      "expected_status": "OK",
+      "status_match": true,
+      "delta": 0.0,
+      "result": "PASS"
+    },
+    {
+      "metric": "Portfolio modified duration",
+      "computed_value": "3.88 yrs",
+      "expected_value": "3.88 yrs",
+      "value_match": true,
+      "computed_status": "OK",
+      "expected_status": "OK",
+      "status_match": true,
+      "delta": 0.0,
+      "result": "PASS"
+    },
+    {
+      "metric": "Portfolio DV01",
+      "computed_value": "SGD 38,790 / bp",
+      "expected_value": "SGD 38,790 / bp",
+      "value_match": true,
+      "computed_status": "OK",
+      "expected_status": "OK",
+      "status_match": true,
+      "delta": 0.0,
+      "result": "PASS"
+    }
+  ],
+  "traceability": [
+    {
+      "figure": "allocation_singapore_government_securities",
+      "graph_path": "(AssetClass:singapore_government_securities)",
+      "citation": {
+        "source_doc": "sample_fund_guidelines.pdf",
+        "page": 1,
+        "chunk_id": "chunk_sec2_sgs",
+        "passage_summary": "Section 2 allocation table - Singapore Government Securities (20-60% of NAV)"
+      },
+      "result": "PASS"
+    },
+    {
+      "figure": "allocation_mas_bills",
+      "graph_path": "(AssetClass:mas_bills)",
+      "citation": {
+        "source_doc": "sample_fund_guidelines.pdf",
+        "page": 1,
+        "chunk_id": "chunk_sec2_masbills",
+        "passage_summary": "Section 2 allocation table - MAS Bills (0-40% of NAV)"
+      },
+      "result": "PASS"
+    },
+    {
+      "figure": "allocation_investment_grade_corporate_bonds",
+      "graph_path": "(AssetClass:investment_grade_corporate_bonds)",
+      "citation": {
+        "source_doc": "sample_fund_guidelines.pdf",
+        "page": 1,
+        "chunk_id": "chunk_sec2_igcorp",
+        "passage_summary": "Section 2 allocation table - Investment Grade Corporate Bonds (10-50% of NAV)"
+      },
+      "result": "PASS"
+    },
+    {
+      "figure": "allocation_high_yield_bonds",
+      "graph_path": "(AssetClass:high_yield_bonds)",
+      "citation": {
+        "source_doc": "sample_fund_guidelines.pdf",
+        "page": 1,
+        "chunk_id": "chunk_sec2_hy",
+        "passage_summary": "Section 2 allocation table - High Yield Bonds (0-15% of NAV)"
+      },
+      "result": "PASS"
+    },
+    {
+      "figure": "allocation_foreign_currency_bonds_hedged",
+      "graph_path": "(AssetClass:foreign_currency_bonds_hedged)",
+      "citation": {
+        "source_doc": "sample_fund_guidelines.pdf",
+        "page": 2,
+        "chunk_id": "chunk_sec2_fxbonds",
+        "passage_summary": "Section 2 allocation table - Foreign Currency Bonds (hedged) (0-20% of NAV)"
+      },
+      "result": "PASS"
+    },
+    {
+      "figure": "allocation_structured_credit_abs_mbs",
+      "graph_path": "(AssetClass:structured_credit_abs_mbs)",
+      "citation": {
+        "source_doc": "sample_fund_guidelines.pdf",
+        "page": 2,
+        "chunk_id": "chunk_sec2_structcredit",
+        "passage_summary": "Section 2 allocation table - Structured Credit (ABS/MBS) (0-10% of NAV)"
+      },
+      "result": "PASS"
+    },
+    {
+      "figure": "allocation_cash_and_cash_equivalents",
+      "graph_path": "(AssetClass:cash_and_cash_equivalents)",
+      "citation": {
+        "source_doc": "sample_fund_guidelines.pdf",
+        "page": 2,
+        "chunk_id": "chunk_sec2_cash",
+        "passage_summary": "Section 2 allocation table - Cash & Cash Equivalents (5-25% of NAV)"
+      },
+      "result": "PASS"
+    },
+    {
+      "figure": "aggregate_non_ig_exposure",
+      "graph_path": "(AssetClass:high_yield)-[:CONTRIBUTES_TO]->(Aggregate:non_ig)<-[:CONTRIBUTES_TO]-(AssetClass:structured_credit)",
+      "citation": {
+        "source_doc": "sample_fund_guidelines.pdf",
+        "page": 2,
+        "chunk_id": "chunk_sec2_nonig_note",
+        "passage_summary": "Section 2 note - aggregate HY + structured credit exposure cap 20% of NAV"
+      },
+      "result": "PASS"
+    },
+    {
+      "figure": "largest_single_corporate_issuer",
+      "graph_path": "(Issuer:changi_logistics_pte_ltd)-[:SUBJECT_TO_CAP]->(Aggregate:single_issuer)",
+      "citation": {
+        "source_doc": "sample_fund_guidelines.pdf",
+        "page": 2,
+        "chunk_id": "chunk_sec3_2_single_issuer",
+        "passage_summary": "Section 3.2 - no single issuer (excl. Singapore Govt) > 8% of NAV"
+      },
+      "result": "PASS"
+    },
+    {
+      "figure": "largest_gre_issuer",
+      "graph_path": "(Issuer:redhill_power_pte_ltd)-[:SUBJECT_TO_CAP]->(Aggregate:gre)",
+      "citation": {
+        "source_doc": "sample_fund_guidelines.pdf",
+        "page": 2,
+        "chunk_id": "chunk_sec3_2_gre",
+        "passage_summary": "Section 3.2 - government-related entities capped at 12% per issuer"
+      },
+      "result": "PASS"
+    },
+    {
+      "figure": "liquid_assets_ratio",
+      "graph_path": "(Aggregate:liquid_assets)",
+      "citation": {
+        "source_doc": "sample_fund_guidelines.pdf",
+        "page": 2,
+        "chunk_id": "chunk_sec3_3_liquidity",
+        "passage_summary": "Section 3.3 - SGS + MAS Bills + Cash must be >= 25% NAV (normal), 35% (stress)"
+      },
+      "result": "PASS"
+    },
+    {
+      "figure": "portfolio_modified_duration",
+      "graph_path": "(RiskMetric:modified_duration)",
+      "citation": {
+        "source_doc": "sample_fund_guidelines.pdf",
+        "page": 2,
+        "chunk_id": "chunk_sec3_1_duration",
+        "passage_summary": "Section 3.1 - Modified Duration limit 2.0-6.5 years"
+      },
+      "result": "PASS"
+    },
+    {
+      "figure": "portfolio_dv01",
+      "graph_path": "(RiskMetric:dv01)",
+      "citation": {
+        "source_doc": "sample_fund_guidelines.pdf",
+        "page": 2,
+        "chunk_id": "chunk_sec3_1_dv01",
+        "passage_summary": "Section 3.1 - Portfolio DV01 limit SGD 85,000 per bp"
+      },
+      "result": "PASS"
+    }
+  ],
+  "firewall_check": {
+    "passed": true,
+    "unexplained_numbers": [],
+    "checked_numbers": [
+      "25",
+      "4.0",
+      "5",
+      "8.0"
+    ],
+    "allowed_numbers": [
+      "0",
+      "10",
+      "100.0",
+      "12",
+      "15",
+      "15.0",
+      "188.0",
+      "2.0",
+      "20",
+      "20.0",
+      "25",
+      "25.0",
+      "3.88",
+      "33.0",
+      "35.0",
+      "38790",
+      "4.0",
+      "40",
+      "45.6",
+      "47.0",
+      "5",
+      "5.0",
+      "50",
+      "58.3",
+      "6.0",
+      "6.5",
+      "60",
+      "60.0",
+      "66.0",
+      "7.0",
+      "75.0",
+      "8",
+      "8.0",
+      "85000",
+      "9.0"
+    ]
+  }
+}
