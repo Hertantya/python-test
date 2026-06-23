@@ -1,4 +1,4 @@
-# InterOpera Audit Report Engine
+# Audit Report Engine
 
 A command-line tool that extracts fund data from source documents, computes compliance figures, generates narratives, exports reports, and runs reconciliation checks — for Firm A and Firm B.
 
